@@ -4,14 +4,14 @@
   图标来自 https://simpleicons.org 或 https://img.shields.io
 -->
 
-<h1 align="center">👋 Hi there, I'm 简仁鑫</h1>
+<h1 align="center">👋 Hi there, I'm 潘直上</h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=zhishang2023&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
 <p align="center">
-  <strong>Frontend Developer</strong> @ 易控智驾 (Eacon)<br>
+  <strong>Frontend Developer</strong><br>
   Vue · TypeScript · Vite · AI-assisted development
 </p>
 
