@@ -21,10 +21,9 @@
 
 - 🔭 **Currently working at** 易控智驾 (Eacon) — building autonomous mining solutions  
 - 🌱 **Deep diving into** Vue 3 · TypeScript · Vite · AI-assisted development  
-- 🛠️ **Daily tools:** Codex CLI · npm · iTerm2 · 易控小龙虾 🦞 · 飞书  
+- 🛠️ **Daily tools:** Codex CLI · npm · iTerm2 · 小龙虾 🦞 · curor  
 - 📫 **Reach me:**  
-  - binglin0610@gmail.com  
-  - jianrenxin@eacon.com  
+  - zhishang0223@gmail.com  
 - ⚡ **Fun fact:** From Windows → macOS, still getting used to those Cmd keys 🫠
 
 ---
